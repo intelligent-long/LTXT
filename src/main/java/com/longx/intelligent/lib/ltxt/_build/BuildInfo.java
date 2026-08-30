@@ -1,4 +1,4 @@
-package com.longx.intelligent.lib.ltxt;
+package com.longx.intelligent.lib.ltxt._build;
 
 /**
  * Created by LONG on 2026/8/30 at 21:59.
